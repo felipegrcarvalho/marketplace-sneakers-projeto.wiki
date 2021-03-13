@@ -1,2 +1,2 @@
 # Diagrama de Atividades: Sneakers Marketplace
-![](C:\Users\felip\OneDrive\Área de Trabalho/Modelo(Diagrama de atividades).png)
+![](Users\felip\OneDrive\Área de Trabalho/diagrama)
