@@ -4,11 +4,19 @@ Nosso objetivo é a construção de um marketplace de revenda de tênis limitado
 * Nome
 * cnpj
 * Produto
-* cidade
+
+# Intermediário
+* Nome
+* Produto
 
 # Cliente
 * Nome
+* Endereço
+* Telefone
 * cpf
-* idade
-* cidade
 
+#Produto
+* Nome
+* numProduto
+* Preço
+* Descrição
