@@ -1,2 +1,2 @@
 # Diagrama
-![Diagram 2021-04-19 21-51-30](https://user-images.githubusercontent.com/73617874/115321092-80343b00-a159-11eb-9b45-b668fa2e6368.png)
+![Diagram 2021-04-20 09-23-00](https://user-images.githubusercontent.com/73617874/115395353-2879ec00-a1ba-11eb-87a4-d2af7e9e0dca.png)
