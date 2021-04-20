@@ -1,2 +1,2 @@
 # Diagrama
-![Diagrama-casodeuso](https://user-images.githubusercontent.com/73617874/115127376-58ec3b00-9fac-11eb-8350-8388a20fa924.png)
+![Diagram 2021-04-19 21-45-24](https://user-images.githubusercontent.com/73617874/115320640-a3aab600-a158-11eb-85b7-cfca2123b9a9.png)
