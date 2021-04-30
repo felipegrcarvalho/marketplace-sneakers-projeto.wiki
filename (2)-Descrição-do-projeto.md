@@ -1,22 +1,42 @@
-Nosso objetivo é a construção de um marketplace de revenda de tênis limitados. Hoje em dia a revenda de tênis considerados “raros” está ganhando muita força no Brasil e no mundo, são modelos que existem em pouca quantidade mas a procura é enorme.
+# Objetivo
+Desenvolver um E-commerce de compra/venda de tênis raros (Sneakers).
 
-# Fornecedor
-* Nome
-* cnpj
-* Produto
-
-# Intermediário
+### Fornecedor
 * Nome
 * Produto
 
-# Cliente
+### Intermediário
+* Nome
+* Anuncio
+
+### Cliente
 * Nome
 * Endereço
 * Telefone
 * cpf
 
-# Produto
+### Produto
 * Nome
 * numProduto
 * Preço
 * Descrição
+
+### Anuncio
+* Produto
+* Data
+
+### Pedido
+* numPedido
+* Preco
+* itemPedido
+* Pagamento
+
+### itemPedido
+* Produto
+* Disponivel
+
+### Pagamento
+* formaPagamento
+* Pago
+
+
