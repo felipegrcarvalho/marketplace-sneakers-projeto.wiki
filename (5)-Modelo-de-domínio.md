@@ -1,2 +1,2 @@
 # Diagrama de classes de domínio
-![class-diagram](https://user-images.githubusercontent.com/73617874/116750148-6526be00-a9d8-11eb-82fb-ef77751943b9.jpeg)
+![class-diagram](https://user-images.githubusercontent.com/73617874/116899462-f337ba00-ac0d-11eb-822c-f9f52aa541b6.jpeg)
