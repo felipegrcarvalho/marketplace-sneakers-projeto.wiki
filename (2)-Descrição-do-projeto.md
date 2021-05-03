@@ -30,6 +30,7 @@ Desenvolver um E-commerce de compra/venda de tênis raros (Sneakers).
 ### itemPedido
 * Produto
 * Disponivel
+* Preco
 
 ### Pagamento
 * formaPagamento
